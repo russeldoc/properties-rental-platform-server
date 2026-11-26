@@ -1,0 +1,14 @@
+node_modules/
+
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vercel
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Session cookies
+cookies.txt
